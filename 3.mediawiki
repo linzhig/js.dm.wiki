@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            width: 100px;
+            height: 100px;
+            background: rgb(23, 97, 158);
+        }
+    </style>
+    <script src="../JS\1.js"></script>
+</head>
+<body>
+    <div id="box" style="width: 200px;">
+    <p id = "p1">123</p>
+
+    </div>
+    <script>
+        //var 全局变量 会成为window属性
+        //let 叫做 变量
+        // const 常量
+        //div .有个事件 = 记录事件
+        // document.getElementById("box").onclick = function () {
+        //     document.getElementById("box").innerHTML = 'ssss'
+        // }
+        // let b1 = document.getElementById("box");
+        // b1.onmouseover = function () {
+        //     b1.style.width = "500px"
+        //     console.log(b1.style.width ); 
+        // }
+        
+    </script>
+</body>
+</html>
+JS
+window.onload = function () {
+    let p1 = document.getElementById("p1");
+    let b1 = document.getElementById("box");
+        b1.onmousemove = function () {
+        p1.innerHTML = "<a href='https://www.baidu.com'>百度</a>"
+}
+}
